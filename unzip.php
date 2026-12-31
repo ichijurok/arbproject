@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-$zipPath = '/home/l8jdunxfkbu7/public_html/florida.zip';
-$outputDir = '/home/l8jdunxfkbu7/public_html';
+$zipPath = '/home/thiremij/homeinterior.pk/zip.zip';
+$outputDir = '/home/thiremij/homeinterior.pk';
 
 if (!class_exists(ZipArchive::class)) {
     exit("Error: ekstensi PHP ZipArchive belum aktif.\n");
